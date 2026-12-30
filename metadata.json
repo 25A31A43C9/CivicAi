@@ -1,0 +1,6 @@
+{
+  "name": "CivicAI",
+  "description": "Explore Technology. Understand Society. Build a Better Future. An educational chatbot for Civic Technologies.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
